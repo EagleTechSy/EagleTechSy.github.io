@@ -118,3 +118,17 @@ dialog:has(.phone) .controls{background:#1c1925;position:sticky;bottom:0;padding
  .teaser .copy{padding:0 6% 5%;flex-direction:row-reverse;justify-content:space-between;align-items:center}
  .teaser h3{margin:0;font-size:36px}
 }
+
+/* Bilingual portfolio: original dark visual identity remains the default design. */
+@font-face{font-family:NotoArabic;src:url(assets/NotoSansArabic.ttf);font-weight:100 900;font-display:swap}
+.header-tools{display:flex;align-items:center;gap:7px;flex:none}
+.lang-switch,.theme-toggle{display:grid;place-items:center;background:#191820;color:#dec6ff;border:1px solid var(--edge);border-radius:12px;min-width:42px;height:42px;font-size:13px;font-weight:700;cursor:pointer}.lang-switch{padding:0 10px}.lang-switch[lang=ar]{font-family:NotoArabic,Arial,sans-serif}
+.moon{display:none}[data-theme=light] .sun{display:none}[data-theme=light] .moon{display:block}
+[dir=rtl] body{font-family:NotoArabic,Arial,sans-serif}[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3,[dir=rtl] strong,[dir=rtl] .label,[dir=rtl] .tag,[dir=rtl] em{font-family:inherit;letter-spacing:0;line-height:1.42}[dir=rtl] h1{font-size:clamp(43px,6vw,79px)}
+[dir=rtl] .logo{direction:ltr;font-family:DM,Arial,sans-serif}[dir=rtl] .label:before{margin-right:0;margin-left:12px}[dir=rtl] .card,[dir=rtl] .site-link{text-align:right}[dir=rtl] .live:before,[dir=rtl] .soon:before{margin-right:0;margin-left:8px}[dir=rtl] footer span{margin-right:0;margin-left:auto}
+[dir=rtl] .phone,[dir=rtl] .art,[dir=rtl] #stage,[dir=rtl] .stack{direction:ltr}
+[data-theme=light]{color-scheme:light;--lilac:#6224bd;--muted:#5a4d70;--edge:#dcd2eb;--bg:#f9f7ff}
+[data-theme=light] body{color:#21153b}[data-theme=light] header{background:#f9f7fff2;border-color:var(--edge)}[data-theme=light] .card,[data-theme=light] .lang-switch,[data-theme=light] .theme-toggle{background:#fff;color:#21153b}[data-theme=light] .pill{background:#6325c2;color:#fff}[data-theme=light] .pill:hover{background:#5520a7}[data-theme=light] .portrait:before{background:radial-gradient(ellipse,#c6a1ff88,transparent 69%)}[data-theme=light] .stack li{color:#512299;border-color:var(--edge)}[data-theme=light] #contact{background:radial-gradient(ellipse at 50% 120%,#e7d4ff,#f3eafd 75%)}[data-theme=light] .site-link{color:#512299;border-color:#bca7dc}[data-theme=light] .site-link:hover{background:#e7d6ff}[data-theme=light] .tag.live{color:#087655}[data-theme=light] .teaser{background:#100d19;color:#fff}[data-theme=light] .teaser .tag{color:#ead8ff}
+[data-theme=light] dialog{background:#fff;color:#21153b;border-color:var(--edge)}[data-theme=light] .panel>.row:first-child,[data-theme=light] dialog:has(.phone) .controls{background:#fff}[data-theme=light] .round{background:#ede5fa;color:#512299}[data-theme=light] #caption{color:#504264}[data-theme=light] #stage{background:#eee8f6}[data-theme=light] #stage:has(.phone){background:none}
+@media(max-width:740px){.header-tools{gap:5px}.nav-contact,.nav-github{display:none}.theme-toggle,.lang-switch{min-width:39px;height:39px}.lang-switch{padding:0 8px}}
+@media(max-width:440px){.bar{gap:6px}nav{gap:10px}.logo img{width:38px}[dir=rtl] h1{font-size:clamp(41px,11vw,55px)}}

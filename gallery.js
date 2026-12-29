@@ -1,4 +1,4 @@
-const projects = {
+const enProjects = {
   chatapp: ['ChatApp','Coming soon · Mobile app','Fictional chats · Tap a preview to zoom.',[
     ['phone private','Private chat'],['phone rooms','Damascus rooms'],['phone night','Evenings in Damascus']]],
   coffee: ['Coffee Beans','Mobile design concept','The opening screen uses café photography to set the mood. The menu shifts to a light background so drink photos, prices and add buttons are easy to compare.',[
@@ -6,6 +6,13 @@ const projects = {
   dribbble: ['Dribbble redesign','Independent web concept','I brought search into the hero and grouped discovery filters directly beneath it, so visitors can start with a keyword or browse a category.',[['dribbble.jpg','Landing page']]],
   youtube: ['YouTube redesign','Independent web concept','A dark home feed with category shortcuts above a grid of thumbnails. A separate navigation rail keeps subscriptions and browsing tools within reach.',[['youtube.jpg','Home feed']]]
 };
+const arProjects = {
+  chatapp: ['ChatApp','قريباً · تطبيق موبايل','محادثات تخيلية · اضغط على المعاينة للتكبير.',[['phone private','محادثة خاصة'],['phone rooms','غرف دمشق'],['phone night','أمسيات دمشق']]],
+  coffee: ['Coffee Beans','تصميم موبايل تجريبي','شاشة افتتاحية بصور المقاهي، وقائمة فاتحة لتسهيل مقارنة المشروبات والأسعار.',[['cup start','الترحيب'],['cup menu','قائمة المشروبات']]],
+  dribbble: ['Dribbble redesign','تصميم ويب مستقل','واجهة بحث رئيسية مع فلاتر الاكتشاف لتسهيل تصفح المحتوى.',[['dribbble.jpg','الصفحة الرئيسية']]],
+  youtube: ['YouTube redesign','تصميم ويب مستقل','واجهة داكنة مع تصنيفات فوق الصور المصغّرة وشريط تنقل جانبي.',[['youtube.jpg','الصفحة الرئيسية']]]};
+const projects = document.documentElement.lang === 'ar' ? arProjects : enProjects;
+const assetBase = new URL('assets/', document.currentScript.src);
 const dialog = document.querySelector('dialog');
 const get = id => document.getElementById(id);
 let current, index;
@@ -16,7 +23,7 @@ function show(step) {
   const phone = asset.startsWith('phone ');
   const image = document.createElement(phone ? 'button' : asset.endsWith('.jpg') ? 'img' : 'span');
   if (image.tagName === 'IMG') {
-    image.src = 'assets/' + asset;
+    image.src = new URL(asset,assetBase).href;
     image.alt = current[0] + ' — ' + label;
   } else {
     image.className = asset;
@@ -24,7 +31,7 @@ function show(step) {
     image.setAttribute('aria-label',current[0] + ' — ' + label);
   }
   if (phone) {
-    image.setAttribute('aria-label','Zoom ' + label);
+    image.setAttribute('aria-label',(document.documentElement.lang === 'ar' ? 'تكبير ' : 'Zoom ') + label);
     image.setAttribute('aria-pressed','false');
     image.onclick = () => {
       const zoomed=image.classList.toggle('zoomed');

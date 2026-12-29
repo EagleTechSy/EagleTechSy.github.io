@@ -67,6 +67,8 @@ h3,strong{font-weight:700;font-size:clamp(25px,2.4vw,34px);letter-spacing:-.04em
 .stack{flex-wrap:wrap;gap:8px;padding:0;list-style:none}.stack li{border:1px solid #544364;border-radius:26px;padding:6px 14px;font-size:14px;color:#dec6ff}
 #contact{background:radial-gradient(ellipse at 50% 120%,#63399c,#251835 75%);text-align:center;padding:clamp(44px,6vw,90px) 18px;border-radius:26px}
 #contact .pill{margin:auto}#contact .label:before{display:none}
+.site-link{display:inline-flex;align-items:center;gap:10px;margin:20px auto 0;padding:9px 16px;border:1px solid #82669e;border-radius:14px;color:#dec6ff;font-weight:700;font-size:14px;text-align:left}
+.site-link small{display:block;color:var(--muted);font-weight:400;font-size:12px}.site-link:hover{background:#ffffff13;border-color:var(--lilac)}
 footer{padding:40px 0;gap:24px;color:var(--muted);font-size:14px}footer span{margin-right:auto}
 body:has(dialog[open]){overflow:hidden}
 dialog{width:min(94%,670px);max-height:92vh;max-height:92dvh;border:1px solid #53475e;background:#1c1925;color:white;border-radius:22px;padding:0}
@@ -91,7 +93,8 @@ dialog h2{font-size:clamp(30px,5vw,42px);margin:0 0 10px}dialog p{font-size:15px
  #about{gap:16px}#about h2{margin-bottom:8px}
  footer{flex-wrap:wrap;gap:16px}footer span{width:100%}
 }
-@media(max-width:440px){.logo span{display:none}nav{font-size:14px}}
+@media(max-width:440px){.logo span{display:none}nav{font-size:13px;gap:clamp(8px,2.7vw,12px)}}
+@media(max-width:360px){.logo img{width:36px}.actions{gap:14px}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.card{transition:transform .22s,border-color .22s}.card:hover{transform:translateY(-4px)}}
 
 #stage:has(.phone){padding:9px;background:none}

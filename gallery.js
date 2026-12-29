@@ -1,5 +1,5 @@
 const projects = {
-  ichat: ['iChat','Coming soon · Mobile app','Fictional chats · Tap a preview to zoom.',[
+  chatapp: ['ChatApp','Coming soon · Mobile app','Fictional chats · Tap a preview to zoom.',[
     ['phone private','Private chat'],['phone rooms','Damascus rooms'],['phone night','Evenings in Damascus']]],
   coffee: ['Coffee Beans','Mobile design concept','The opening screen uses café photography to set the mood. The menu shifts to a light background so drink photos, prices and add buttons are easy to compare.',[
     ['cup start','Welcome'],['cup menu','Drink menu']]],

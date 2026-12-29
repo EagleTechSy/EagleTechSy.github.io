@@ -13,7 +13,7 @@ header{position:sticky;top:0;z-index:5;background:#100f15f5;border-bottom:1px so
 .bar,nav,.logo,.actions,.pill,.stack,footer,.row,.tag{display:flex;align-items:center}
 .bar{height:78px;justify-content:space-between}
 .logo{gap:12px;font-size:21px;letter-spacing:-.7px;font-weight:bold}.logo b,em,.plain:hover,nav a:hover,footer a:hover{color:var(--lilac)}
-.logo img{width:34px}
+.logo img{width:58px}
 nav{gap:clamp(16px,3.7vw,52px);font-size:15px;color:var(--muted)}
 nav a,footer a,.plain{padding-block:12px}
 .pill{width:fit-content;justify-content:center;gap:18px;padding:14px 23px;border-radius:40px;background:var(--lilac);color:#191024;font-weight:700;font-size:15px}
@@ -29,7 +29,7 @@ p{color:var(--muted)}.lead{font-size:clamp(17px,1.48vw,20px);max-width:46ch}
 .portrait{width:91%;max-width:403px;justify-self:center;position:relative;isolation:isolate}
 .portrait:before{content:"";position:absolute;inset:-13% -12%;background:radial-gradient(ellipse,#8a41e588,transparent 69%);z-index:-1}
 .portrait:after{content:"";position:absolute;inset:3% -3% -3% 3%;border:1px solid #ab83ec80;border-radius:6%;z-index:-1}
-.portrait img{width:100%;aspect-ratio:415/450;object-fit:cover;object-position:top;border-radius:6%}
+.portrait img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:top;border-radius:6%}
 .portrait span{position:absolute;bottom:5%;left:-7%;font:clamp(55px,7vw,100px)/1 Arial;color:#d2b4ff;transform:rotate(12deg)}
 #projects,#about{border-top:1px solid var(--edge);padding:clamp(48px,6vw,80px) 0}
 h2{font-size:clamp(40px,5.2vw,68px);margin:16px 0 36px}
@@ -83,7 +83,7 @@ dialog h2{font-size:clamp(30px,5vw,42px);margin:0 0 10px}dialog p{font-size:15px
  .concept-grid strong{font-size:20px}
 }
 @media(max-width:740px){
- .top{display:none}.bar{height:66px}.logo{font-size:18px;gap:6px}.logo img{width:28px}
+ .top{display:none}.bar{height:66px}.logo{font-size:18px;gap:6px}.logo img{width:44px}
  .hero{grid-template-columns:1fr;gap:36px;padding:48px 0}.portrait{width:min(72%,310px)}
  h1{font-size:clamp(44px,12vw,72px)}.actions{gap:20px}.pill{font-size:14px;padding:13px 18px}
  .features,.concept-grid,#about{grid-template-columns:1fr}.wrap{width:min(90%,500px)}
